@@ -1,0 +1,104 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Batuhan Uçar</title>
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial, sans-serif;
+}
+
+body{
+height:100vh;
+display:flex;
+justify-content:center;
+align-items:center;
+background:linear-gradient(270deg,#0f172a,#1e293b,#020617);
+background-size:600% 600%;
+animation:bgMove 12s infinite;
+color:white;
+text-align:center;
+}
+
+@keyframes bgMove{
+0%{background-position:0% 50%}
+50%{background-position:100% 50%}
+100%{background-position:0% 50%}
+}
+
+.card{
+background:rgba(255,255,255,0.05);
+backdrop-filter:blur(15px);
+padding:40px;
+border-radius:20px;
+width:280px;
+box-shadow:0 10px 40px rgba(0,0,0,0.6);
+animation:fade 1.2s ease;
+}
+
+@keyframes fade{
+from{opacity:0; transform:translateY(30px);}
+to{opacity:1; transform:translateY(0);}
+}
+
+img{
+width:110px;
+border-radius:100%;
+margin-bottom:15px;
+border:3px solid #3b82f6;
+}
+
+h1{
+font-size:24px;
+margin-bottom:5px;
+}
+
+p{
+opacity:0.7;
+margin-bottom:25px;
+}
+
+a{
+display:block;
+margin:10px 0;
+padding:12px;
+border-radius:10px;
+background:#2563eb;
+text-decoration:none;
+color:white;
+font-weight:bold;
+transition:0.3s;
+}
+
+a:hover{
+transform:scale(1.05);
+background:#1d4ed8;
+}
+
+</style>
+</head>
+
+<body>
+
+<div class="card">
+
+<img src="https://i.imgur.com/yourphoto.jpg">
+
+<h1>Batuhan Uçar</h1>
+<p>Dijital Kartvizit</p>
+
+<a href="https://instagram.com/kullaniciadi">📷 Instagram</a>
+<a href="https://wa.me/905XXXXXXXXX">💬 WhatsApp</a>
+<a href="tel:+905XXXXXXXXX">📞 Telefon</a>
+<a href="https://maps.google.com">📍 Konum</a>
+
+</div>
+
+</body>
+</html>
